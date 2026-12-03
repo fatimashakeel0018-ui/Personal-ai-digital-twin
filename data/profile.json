@@ -1,0 +1,55 @@
+{
+    "profile": {
+        "name": "Fatima Shaikh",
+        "contact": {
+            "location": "Karachi, Pakistan",
+            "phone": "03332019096",
+            "email": "fatimashakeel0018@gmail.com"
+        },
+        "professional_summary": "Motivated and dedicated Software Engineering student at UBIT, University of Karachi, seeking an opportunity in a software house to enhance programming and technical skills. Passionate about software development, problem solving, and learning new technologies.",
+        "education": [
+            {
+                "qualification": "BS Software Engineering",
+                "institution": "UBIT, University of Karachi",
+                "status": "Currently studying"
+            },
+            {
+                "qualification": "Intermediate",
+                "group": "Pre-Engineering",
+                "grade": "A+"
+            },
+            {
+                "qualification": "Matriculation",
+                "group": "Science Group",
+                "grade": "A+"
+            }
+        ],
+        "technical_skills": [
+            "Java Programming",
+            "Basic C++ Programming",
+            "Problem Solving",
+            "MS Word",
+            "PowerPoint",
+            "Excel",
+            "Communication Skills",
+            "Teamwork and Collaboration",
+            "Quick Learning Ability"
+        ],
+        "academic_projects_and_practice": [
+            "Developed basic Java and C++ programs using loops, arrays, strings, and functions.",
+            "Practiced logic-building and problem-solving tasks.",
+            "Completed academic presentations and programming assignments."
+        ],
+        "strengths": [
+            "Responsible and hardworking",
+            "Fast learner",
+            "Good communication skills",
+            "Passionate about software development",
+            "Able to work under pressure"
+        ],
+        "languages": [
+            "English",
+            "Urdu"
+        ]
+    }
+}
